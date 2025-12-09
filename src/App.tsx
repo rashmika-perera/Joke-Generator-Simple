@@ -13,6 +13,7 @@ function App() {
   const [loading, setLoading] = useState(false);
   const [showPunchline, setShowPunchline] = useState(false);
 
+  // Function to fetch a random joke
   const fetchJoke = async () => {
     setLoading(true);
     setShowPunchline(false);
