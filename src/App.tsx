@@ -52,7 +52,6 @@ function App() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
       >
-        {/* Header */}
         <motion.div 
           className="text-center mb-8"
           initial={{ opacity: 0, scale: 0.5 }}
